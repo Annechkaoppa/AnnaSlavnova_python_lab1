@@ -279,5 +279,5 @@ ruff check .
 GitHub Actions автоматически запускает тесты и проверку Ruff при `push` и `pull_request`.
 
 В истории проверок представлены неудачный запуск и успешный запуск после исправления в рамках одного Pull Request:
-- [Неудачный запуск](<ссылка-на-упавший-запуск>)
+- [Неудачный запуск](<https://github.com/Annechkaoppa/AnnaSlavnova_python_lab1/actions/runs/51953687509>)
 - [Успешный запуск после исправления](<https://github.com/Annechkaoppa/AnnaSlavnova_python_lab1/actions/runs/51951968679>)
