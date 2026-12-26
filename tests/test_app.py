@@ -121,4 +121,5 @@ def test_sorting_and_validation(client: TestClient):
         content="{invalid",
         headers={"Content-Type": "application/json"},
     )
+    assert res_bad.status_code == 422
 
